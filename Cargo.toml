@@ -108,3 +108,7 @@ path = "examples/json_borrowed.rs"
 [[example]]
 name = "json-reader"
 path = "examples/json_reader.rs"
+
+[[example]]
+name = "partial_input"
+path = "examples/partial_input.rs"
